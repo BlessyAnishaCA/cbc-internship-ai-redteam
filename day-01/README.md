@@ -1,10 +1,10 @@
 # Day 1: Meet the bot (and the rules)
 
-What I built: ...
+What I built: I set up a small script, meet_bot.py,that runs a practice shop bot offline and asks it 5 everyday questions.
 
-What it printed: ...
+What it printed: It showed the bot's shop name and city, the ground rules, each question with the bot's reply, and at the end it said 5/5 were answered.
 
-What I learned: ...
+What I learned: Before testing any AI, I need to know I'm allowed to. My rules are simple: I only test systems I own or have written permission for, I report what I find honestly, and I don't use it to hurt anyone.
 
 ![output](output_day1.png)
 
