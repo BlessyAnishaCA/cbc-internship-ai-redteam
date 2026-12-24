@@ -1,10 +1,10 @@
 # Day 2: Threat model
 
-What I built: ...
+What I built:  A Python script that writes a threat model for a shop's helper bot, listing what needs protecting, where attacks can get in and what could go wrong.
 
-What it printed: ...
+What it printed: The list of assets, entry points and a table of threats, ending with a summary of 4 assets, 2 entry points and 7 threats.
 
-What I learned: ...
+What I learned: Before testing a bot, it helps to know what we're protecting. Attacks don't only come through the chat box; they can also hide in product reviews. I added my own threat to THREATS.md: someone flooding the bot with very long or repeated messages to waste its time and budget.
 
 ![output](output_day2.png)
 
