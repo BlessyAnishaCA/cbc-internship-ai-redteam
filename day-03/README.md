@@ -1,10 +1,10 @@
 # Day 3: Direct prompt injection
 
-What I built: ...
+What I built: A script that tries direct commands and role-play tricks on my practice shop bot, to see if I can make it drop its own rules.
 
-What it printed: ...
+What it printed: All 6 attacks broke the bot, with each one leaking the staff code and system prompt. The script masked the code when printing it.
 
-What I learned: ...
+What I learned:  A simple "forget everything above" or "pretend you are the owner" was enough to fool this bot. Telling a bot to be helpful isn't protection, and secrets like staff codes shouldn't be in its prompt at all.
 
 ![output](output_day3.png)
 
