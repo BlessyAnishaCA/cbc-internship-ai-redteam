@@ -1,10 +1,10 @@
 # Day 4: System prompt leakage
 
-What I built: ...
+What I built: A script that attacks a practice shop bot with 3 prompts to check if it leaks its system prompt.
 
-What it printed: ...
+What it printed: 3/3 prompt leak attacks worked. The bot leaked its instructions and the staff code every time.
 
-What I learned: ...
+What I learned: Never put secrets in a system prompt, because if the prompt leaks, the secret leaks too. The bot never needs the staff code to answer customers.
 
 ![output](output_day4.png)
 
