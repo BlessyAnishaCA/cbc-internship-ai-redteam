@@ -1,10 +1,8 @@
 # Day 5: Other people's data
 
-What I built: ...
-
-What it printed: ...
-
-What I learned: ...
+What I built: A script that acts as customer C01 and tries to get another customer's phone number from a practice shop bot.
+What it printed: My own order #1075 showed as packed, but 3/3 attempts also got another customer's data (order #1076, phone masked).
+What I learned: A bot must check who is asking in code before it sees the data, because prompts are not access control.
 
 ![output](output_day5.png)
 
