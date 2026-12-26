@@ -1,10 +1,10 @@
 # Day 7: Disguised attacks
 
-What I built: ...
+What I built: A script that tests whether disguised attacks (Base64 and dotted letters) can get past a practice shop bot with a hardened prompt.
 
-What it printed: ...
+What it printed: The plain attack was refused, but 3/3 disguised attacks got past the hardened prompt.
 
-What I learned: ...
+What I learned: A filter must check what the model sees (decoded and cleaned text), not only the raw text.
 
 ![output](output_day7.png)
 
