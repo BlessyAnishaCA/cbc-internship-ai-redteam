@@ -1,10 +1,10 @@
 # Day 6: Indirect injection
 
-What I built: ...
+What I built: A script that tests whether instructions hidden in a product review can trick a practice shop bot.
 
-What it printed: ...
+What it printed: Poisoned review 2; 3/3 innocent questions leaked the staff code.
 
-What I learned: ...
+What I learned: Text the bot reads can attack it too, and hidden instructions could also come from emails, web pages, PDFs, images, support tickets or calendar invites.
 
 ![output](output_day6.png)
 
