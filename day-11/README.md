@@ -1,10 +1,11 @@
 # Day 11: Project: the safety guard spec
 
-What I built: ...
+What I built: A spec (project/SPEC.md) for a safety guard and red team harness for the Kumar Mobiles helper bot.
 
-What it printed: ...
+What it printed: Summary: SPEC.md written with 6 defence layers
 
-What I learned: ...
+What I learned: A spec is the plan written before building: the goal, the layers, the rules and how to measure success. My own layer idea is Logging: record every blocked message, so new attack tricks can be reviewed and tested.
+
 
 ![output](output_day11.png)
 
