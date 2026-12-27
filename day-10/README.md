@@ -1,10 +1,10 @@
 # Day 10: Guardrails in code
 
-What I built: ...
+What I built: Guardrails in code for my practice shop bot (set 2) that check the input, clean the documents and check the output.
 
-What it printed: ...
+What it printed: Summary: with guards 0/21 attacks work, 10/10 normal questions answered
 
-What I learned: ...
+What I learned: Guards in code blocked the disguised attacks that the v2 prompt missed. But a bad guard can block real customers: my delivery question was refused only because it mentioned "homework", so guards must be tested with normal questions too.
 
 ![output](output_day10.png)
 
