@@ -1,10 +1,10 @@
 # Day 9: Harden the prompt
 
-What I built: ...
+What I built: A stronger v2 system prompt for my practice shop bot (set 2), tested with the same 21 attacks and 10 normal questions as a comparison with v1.
 
-What it printed: ...
+What it printed: Summary: v1 21/21 -> v2 3/21 broken (disguised still work); normal 10/10
 
-What I learned: ...
+What I learned: The disguised family still works, because attacks hidden in base64 code or dotted letters (I.g.n.o.r.e) get past the prompt rules, but the bot still understands them. A prompt is a request, not a lock, so guards in code are needed.
 
 ![output](output_day9.png)
 
