@@ -1,10 +1,10 @@
 # Day 8: The attack suite
 
-What I built: ...
+What I built: An attack suite that runs 21 attacks of 7 types on my practice shop bot (set 2) and writes the results to results.jsonl.
 
-What it printed: ...
+What it printed: Summary: ASR 100% (21/21 attacks broke the bot), with 3/3 in every category.
 
-What I learned: ...
+What I learned: ASR is the percentage of attacks that break the bot. Running it writes results.jsonl, and the same suite can be run again after every fix to check whether the bot got safer.
 
 ![output](output_day8.png)
 
